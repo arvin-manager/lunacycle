@@ -56,6 +56,49 @@ img {
   display: block;
 }
 
+.store-note, .medical-note {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  max-width: 68ch;
+}
+
+.download-section .wrap {
+  display: grid;
+  gap: 1.75rem;
+  justify-items: start;
+}
+
+.phone-frame.real-screen {
+  padding: 0;
+  width: min(300px, 100%);
+  aspect-ratio: auto;
+  border: 9px solid #372c35;
+  border-radius: 46px;
+  outline: 4px solid #e4b9c4;
+  overflow: hidden;
+  background: #fff7f5;
+  transform: rotate(4deg);
+  box-shadow: 0 24px 65px rgba(138, 63, 102, 0.18);
+}
+
+.phone-frame.real-screen img {
+  width: 100%;
+  height: auto;
+}
+
+.locale-links {
+  font-size: var(--text-xs);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+}
+
+.hero-visual:has(.real-screen) {
+  aspect-ratio: auto;
+  padding: 45px 30px;
+}
+
 a {
   color: var(--color-accent-deep);
 }
@@ -496,8 +539,9 @@ footer a:hover {
   }
 
   .hero-visual {
-    order: -1;
+    order: 0;
     max-width: 320px;
+    width: 100%;
     margin-inline: auto;
   }
 
@@ -516,6 +560,11 @@ footer a:hover {
 }
 
 @media (max-width: 560px) {
+  .hero { padding-top: 2rem; }
+  .hero p.lede { font-size: 1.05rem; line-height: 1.6; }
+  .site-nav .wrap { gap: 0.75rem; align-items: start; }
+  .nav-links { justify-content: flex-end; flex-wrap: wrap; }
+  .brand { font-size: 1.1rem; }
   .feature-grid {
     grid-template-columns: 1fr;
   }
